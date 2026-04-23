@@ -1,0 +1,13 @@
+.bg{
+    background-color: yellow;
+    font-family:roboto;
+    text-align: center;
+}
+.heading{
+    color:red;
+}
+.button{
+    background-color: pink;
+    color:blue;
+
+}
